@@ -22,6 +22,7 @@
 
 var isString = require( '@stdlib/assert/is-string' ).isPrimitive;
 var format = require( './../../format' );
+var base = require( './../../base/uppercase' );
 
 
 // MAIN //
@@ -41,7 +42,7 @@ function uppercase( str ) {
 	if ( !isString( str ) ) {
 		throw new TypeError( format( 'invalid argument. Must provide a string. Value: `%s`.', str ) );
 	}
-	return str.toUpperCase();
+	return base( str );
 }
 
 
