@@ -4,12 +4,13 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-29)
+## Unreleased (2026-12-10)
 
 <section class="bug-fixes">
 
 ### Bug Fixes
 
+-   [`2fe9c83`](https://github.com/stdlib-js/stdlib/commit/2fe9c83c3056623c4cc488478c16a6419d7e6f53) - guard global `atob` reference in `string/base/atob` [(#17273)](https://github.com/stdlib-js/stdlib/pull/17273)
 -   [`4c83379`](https://github.com/stdlib-js/stdlib/commit/4c8337989191231862b5c98dbdffe492b827c7c0) - ensure support for empty replacement strings [(#16553)](https://github.com/stdlib-js/stdlib/pull/16553)
 
 </section>
@@ -34,6 +35,7 @@ A total of 5 issues were closed in this release:
 
 <details>
 
+-   [`2fe9c83`](https://github.com/stdlib-js/stdlib/commit/2fe9c83c3056623c4cc488478c16a6419d7e6f53) - **fix:** guard global `atob` reference in `string/base/atob` [(#17273)](https://github.com/stdlib-js/stdlib/pull/17273) _(by Philipp Burckhardt)_
 -   [`a77504b`](https://github.com/stdlib-js/stdlib/commit/a77504bde228793b32171d34fa2c4c39e84bea06) - **chore:** fix JavaScript lint errors [(#16202)](https://github.com/stdlib-js/stdlib/pull/16202) _(by Kratos)_
 -   [`041090e`](https://github.com/stdlib-js/stdlib/commit/041090ea881690bd76e595632547869c1d531d0c) - **chore:** fix JavaScript lint errors in `string/uppercase` [(#16788)](https://github.com/stdlib-js/stdlib/pull/16788) _(by Kartik)_
 -   [`0b96845`](https://github.com/stdlib-js/stdlib/commit/0b96845d12440c242a839c29206c056892a3500f) - **chore:** fix JavaScript lint errors [(#16841)](https://github.com/stdlib-js/stdlib/pull/16841) _(by UJJWAL RAJ, Athan Reines)_
