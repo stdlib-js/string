@@ -36,6 +36,7 @@ A total of 5 issues were closed in this release:
 
 <details>
 
+-   [`fb82e98`](https://github.com/stdlib-js/stdlib/commit/fb82e98b3eddb9bb77b37c56fc7d731aa705747e) - **style:** remove line breaks _(by Athan Reines)_
 -   [`06b6244`](https://github.com/stdlib-js/stdlib/commit/06b6244e8b50ed1d520801ad1a95210536b54be9) - **fix:** preserve surrogate pairs in `string/to-well-formed` [(#16574)](https://github.com/stdlib-js/stdlib/pull/16574) _(by Rajan Pantha)_
 -   [`2fe9c83`](https://github.com/stdlib-js/stdlib/commit/2fe9c83c3056623c4cc488478c16a6419d7e6f53) - **fix:** guard global `atob` reference in `string/base/atob` [(#17273)](https://github.com/stdlib-js/stdlib/pull/17273) _(by Philipp Burckhardt)_
 -   [`a77504b`](https://github.com/stdlib-js/stdlib/commit/a77504bde228793b32171d34fa2c4c39e84bea06) - **chore:** fix JavaScript lint errors [(#16202)](https://github.com/stdlib-js/stdlib/pull/16202) _(by Kratos)_
