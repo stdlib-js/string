@@ -4,12 +4,13 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-10)
+## Unreleased (2026-12-28)
 
 <section class="bug-fixes">
 
 ### Bug Fixes
 
+-   [`06b6244`](https://github.com/stdlib-js/stdlib/commit/06b6244e8b50ed1d520801ad1a95210536b54be9) - preserve surrogate pairs in `string/to-well-formed` [(#16574)](https://github.com/stdlib-js/stdlib/pull/16574)
 -   [`2fe9c83`](https://github.com/stdlib-js/stdlib/commit/2fe9c83c3056623c4cc488478c16a6419d7e6f53) - guard global `atob` reference in `string/base/atob` [(#17273)](https://github.com/stdlib-js/stdlib/pull/17273)
 -   [`4c83379`](https://github.com/stdlib-js/stdlib/commit/4c8337989191231862b5c98dbdffe492b827c7c0) - ensure support for empty replacement strings [(#16553)](https://github.com/stdlib-js/stdlib/pull/16553)
 
@@ -35,6 +36,7 @@ A total of 5 issues were closed in this release:
 
 <details>
 
+-   [`06b6244`](https://github.com/stdlib-js/stdlib/commit/06b6244e8b50ed1d520801ad1a95210536b54be9) - **fix:** preserve surrogate pairs in `string/to-well-formed` [(#16574)](https://github.com/stdlib-js/stdlib/pull/16574) _(by Rajan Pantha)_
 -   [`2fe9c83`](https://github.com/stdlib-js/stdlib/commit/2fe9c83c3056623c4cc488478c16a6419d7e6f53) - **fix:** guard global `atob` reference in `string/base/atob` [(#17273)](https://github.com/stdlib-js/stdlib/pull/17273) _(by Philipp Burckhardt)_
 -   [`a77504b`](https://github.com/stdlib-js/stdlib/commit/a77504bde228793b32171d34fa2c4c39e84bea06) - **chore:** fix JavaScript lint errors [(#16202)](https://github.com/stdlib-js/stdlib/pull/16202) _(by Kratos)_
 -   [`041090e`](https://github.com/stdlib-js/stdlib/commit/041090ea881690bd76e595632547869c1d531d0c) - **chore:** fix JavaScript lint errors in `string/uppercase` [(#16788)](https://github.com/stdlib-js/stdlib/pull/16788) _(by Kartik)_
@@ -64,7 +66,7 @@ A total of 5 issues were closed in this release:
 
 ### Contributors
 
-A total of 7 people contributed to this release. Thank you to the following contributors:
+A total of 8 people contributed to this release. Thank you to the following contributors:
 
 -   Aditya Kumar
 -   Athan Reines
@@ -72,6 +74,7 @@ A total of 7 people contributed to this release. Thank you to the following cont
 -   Kartik
 -   Kratos
 -   Philipp Burckhardt
+-   Rajan Pantha
 -   UJJWAL RAJ
 
 </section>
