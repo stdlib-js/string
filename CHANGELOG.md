@@ -37,6 +37,7 @@ A total of 6 issues were closed in this release:
 
 <details>
 
+-   [`f0c4a6f`](https://github.com/stdlib-js/stdlib/commit/f0c4a6f6117ee6cd8aab5afc7880a25498ee1bab) - **docs:** add missing `@throws` tag [(#17923)](https://github.com/stdlib-js/stdlib/pull/17923) _(by Philipp Burckhardt)_
 -   [`1aaec21`](https://github.com/stdlib-js/stdlib/commit/1aaec2100f2d572ae4779431b0f885dea71c7ec8) - **fix:** update incorrect error message [(#17196)](https://github.com/stdlib-js/stdlib/pull/17196) _(by Rucha Salpure, Athan Reines)_
 -   [`fb82e98`](https://github.com/stdlib-js/stdlib/commit/fb82e98b3eddb9bb77b37c56fc7d731aa705747e) - **style:** remove line breaks _(by Athan Reines)_
 -   [`06b6244`](https://github.com/stdlib-js/stdlib/commit/06b6244e8b50ed1d520801ad1a95210536b54be9) - **fix:** preserve surrogate pairs in `string/to-well-formed` [(#16574)](https://github.com/stdlib-js/stdlib/pull/16574) _(by Rajan Pantha)_
