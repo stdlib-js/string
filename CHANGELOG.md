@@ -10,6 +10,7 @@
 
 ### Bug Fixes
 
+-   [`5ed41e2`](https://github.com/stdlib-js/stdlib/commit/5ed41e2b20fc6284e984e48023042db6fea4c76d) - correctly interpolate invalid arguments [(#18056)](https://github.com/stdlib-js/stdlib/pull/18056)
 -   [`f4329b2`](https://github.com/stdlib-js/stdlib/commit/f4329b29e4e4a7b91c07572ace4cd10043d929c8) - avoid breaking regional indicator pairs followed by extenders [(#17313)](https://github.com/stdlib-js/stdlib/pull/17313)
 -   [`b5c0672`](https://github.com/stdlib-js/stdlib/commit/b5c067256d6d911e3a2162bb90c38c6d7076f97a) - return last code point for single code unit strings [(#17837)](https://github.com/stdlib-js/stdlib/pull/17837)
 -   [`1aaec21`](https://github.com/stdlib-js/stdlib/commit/1aaec2100f2d572ae4779431b0f885dea71c7ec8) - update incorrect error message [(#17196)](https://github.com/stdlib-js/stdlib/pull/17196)
@@ -39,6 +40,7 @@ A total of 7 issues were closed in this release:
 
 <details>
 
+-   [`5ed41e2`](https://github.com/stdlib-js/stdlib/commit/5ed41e2b20fc6284e984e48023042db6fea4c76d) - **fix:** correctly interpolate invalid arguments [(#18056)](https://github.com/stdlib-js/stdlib/pull/18056) _(by Anshika gupta, Athan Reines)_
 -   [`f4329b2`](https://github.com/stdlib-js/stdlib/commit/f4329b29e4e4a7b91c07572ace4cd10043d929c8) - **fix:** avoid breaking regional indicator pairs followed by extenders [(#17313)](https://github.com/stdlib-js/stdlib/pull/17313) _(by Aniket Rana, Mara Averick)_
 -   [`b5c0672`](https://github.com/stdlib-js/stdlib/commit/b5c067256d6d911e3a2162bb90c38c6d7076f97a) - **fix:** return last code point for single code unit strings [(#17837)](https://github.com/stdlib-js/stdlib/pull/17837) _(by Abhay Siri A M)_
 -   [`f0c4a6f`](https://github.com/stdlib-js/stdlib/commit/f0c4a6f6117ee6cd8aab5afc7880a25498ee1bab) - **docs:** add missing `@throws` tag [(#17923)](https://github.com/stdlib-js/stdlib/pull/17923) _(by Philipp Burckhardt)_
@@ -74,11 +76,12 @@ A total of 7 issues were closed in this release:
 
 ### Contributors
 
-A total of 12 people contributed to this release. Thank you to the following contributors:
+A total of 13 people contributed to this release. Thank you to the following contributors:
 
 -   Abhay Siri A M
 -   Aditya Kumar
 -   Aniket Rana
+-   Anshika gupta
 -   Athan Reines
 -   Kanika Sharma
 -   Kartik
