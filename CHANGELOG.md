@@ -4,12 +4,13 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-29)
+## Unreleased (2026-12-30)
 
 <section class="bug-fixes">
 
 ### Bug Fixes
 
+-   [`b5c0672`](https://github.com/stdlib-js/stdlib/commit/b5c067256d6d911e3a2162bb90c38c6d7076f97a) - return last code point for single code unit strings [(#17837)](https://github.com/stdlib-js/stdlib/pull/17837)
 -   [`1aaec21`](https://github.com/stdlib-js/stdlib/commit/1aaec2100f2d572ae4779431b0f885dea71c7ec8) - update incorrect error message [(#17196)](https://github.com/stdlib-js/stdlib/pull/17196)
 -   [`06b6244`](https://github.com/stdlib-js/stdlib/commit/06b6244e8b50ed1d520801ad1a95210536b54be9) - preserve surrogate pairs in `string/to-well-formed` [(#16574)](https://github.com/stdlib-js/stdlib/pull/16574)
 -   [`2fe9c83`](https://github.com/stdlib-js/stdlib/commit/2fe9c83c3056623c4cc488478c16a6419d7e6f53) - guard global `atob` reference in `string/base/atob` [(#17273)](https://github.com/stdlib-js/stdlib/pull/17273)
@@ -37,6 +38,7 @@ A total of 6 issues were closed in this release:
 
 <details>
 
+-   [`b5c0672`](https://github.com/stdlib-js/stdlib/commit/b5c067256d6d911e3a2162bb90c38c6d7076f97a) - **fix:** return last code point for single code unit strings [(#17837)](https://github.com/stdlib-js/stdlib/pull/17837) _(by Abhay Siri A M)_
 -   [`f0c4a6f`](https://github.com/stdlib-js/stdlib/commit/f0c4a6f6117ee6cd8aab5afc7880a25498ee1bab) - **docs:** add missing `@throws` tag [(#17923)](https://github.com/stdlib-js/stdlib/pull/17923) _(by Philipp Burckhardt)_
 -   [`1aaec21`](https://github.com/stdlib-js/stdlib/commit/1aaec2100f2d572ae4779431b0f885dea71c7ec8) - **fix:** update incorrect error message [(#17196)](https://github.com/stdlib-js/stdlib/pull/17196) _(by Rucha Salpure, Athan Reines)_
 -   [`fb82e98`](https://github.com/stdlib-js/stdlib/commit/fb82e98b3eddb9bb77b37c56fc7d731aa705747e) - **style:** remove line breaks _(by Athan Reines)_
@@ -70,8 +72,9 @@ A total of 6 issues were closed in this release:
 
 ### Contributors
 
-A total of 9 people contributed to this release. Thank you to the following contributors:
+A total of 10 people contributed to this release. Thank you to the following contributors:
 
+-   Abhay Siri A M
 -   Aditya Kumar
 -   Athan Reines
 -   Kanika Sharma
