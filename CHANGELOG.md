@@ -10,6 +10,7 @@
 
 ### Bug Fixes
 
+-   [`f4329b2`](https://github.com/stdlib-js/stdlib/commit/f4329b29e4e4a7b91c07572ace4cd10043d929c8) - avoid breaking regional indicator pairs followed by extenders [(#17313)](https://github.com/stdlib-js/stdlib/pull/17313)
 -   [`b5c0672`](https://github.com/stdlib-js/stdlib/commit/b5c067256d6d911e3a2162bb90c38c6d7076f97a) - return last code point for single code unit strings [(#17837)](https://github.com/stdlib-js/stdlib/pull/17837)
 -   [`1aaec21`](https://github.com/stdlib-js/stdlib/commit/1aaec2100f2d572ae4779431b0f885dea71c7ec8) - update incorrect error message [(#17196)](https://github.com/stdlib-js/stdlib/pull/17196)
 -   [`06b6244`](https://github.com/stdlib-js/stdlib/commit/06b6244e8b50ed1d520801ad1a95210536b54be9) - preserve surrogate pairs in `string/to-well-formed` [(#16574)](https://github.com/stdlib-js/stdlib/pull/16574)
@@ -24,9 +25,9 @@
 
 ### Closed Issues
 
-A total of 6 issues were closed in this release:
+A total of 7 issues were closed in this release:
 
-[#14920](https://github.com/stdlib-js/stdlib/issues/14920), [#16126](https://github.com/stdlib-js/stdlib/issues/16126), [#16201](https://github.com/stdlib-js/stdlib/issues/16201), [#16547](https://github.com/stdlib-js/stdlib/issues/16547), [#16784](https://github.com/stdlib-js/stdlib/issues/16784), [#17195](https://github.com/stdlib-js/stdlib/issues/17195)
+[#14920](https://github.com/stdlib-js/stdlib/issues/14920), [#16126](https://github.com/stdlib-js/stdlib/issues/16126), [#16201](https://github.com/stdlib-js/stdlib/issues/16201), [#16547](https://github.com/stdlib-js/stdlib/issues/16547), [#16784](https://github.com/stdlib-js/stdlib/issues/16784), [#17195](https://github.com/stdlib-js/stdlib/issues/17195), [#17312](https://github.com/stdlib-js/stdlib/issues/17312)
 
 </section>
 
@@ -38,6 +39,7 @@ A total of 6 issues were closed in this release:
 
 <details>
 
+-   [`f4329b2`](https://github.com/stdlib-js/stdlib/commit/f4329b29e4e4a7b91c07572ace4cd10043d929c8) - **fix:** avoid breaking regional indicator pairs followed by extenders [(#17313)](https://github.com/stdlib-js/stdlib/pull/17313) _(by Aniket Rana, Mara Averick)_
 -   [`b5c0672`](https://github.com/stdlib-js/stdlib/commit/b5c067256d6d911e3a2162bb90c38c6d7076f97a) - **fix:** return last code point for single code unit strings [(#17837)](https://github.com/stdlib-js/stdlib/pull/17837) _(by Abhay Siri A M)_
 -   [`f0c4a6f`](https://github.com/stdlib-js/stdlib/commit/f0c4a6f6117ee6cd8aab5afc7880a25498ee1bab) - **docs:** add missing `@throws` tag [(#17923)](https://github.com/stdlib-js/stdlib/pull/17923) _(by Philipp Burckhardt)_
 -   [`1aaec21`](https://github.com/stdlib-js/stdlib/commit/1aaec2100f2d572ae4779431b0f885dea71c7ec8) - **fix:** update incorrect error message [(#17196)](https://github.com/stdlib-js/stdlib/pull/17196) _(by Rucha Salpure, Athan Reines)_
@@ -72,14 +74,16 @@ A total of 6 issues were closed in this release:
 
 ### Contributors
 
-A total of 10 people contributed to this release. Thank you to the following contributors:
+A total of 12 people contributed to this release. Thank you to the following contributors:
 
 -   Abhay Siri A M
 -   Aditya Kumar
+-   Aniket Rana
 -   Athan Reines
 -   Kanika Sharma
 -   Kartik
 -   Kratos
+-   Mara Averick
 -   Philipp Burckhardt
 -   Rajan Pantha
 -   Rucha Salpure
