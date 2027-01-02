@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-30)
+## Unreleased (2027-01-02)
 
 <section class="bug-fixes">
 
@@ -40,6 +40,7 @@ A total of 7 issues were closed in this release:
 
 <details>
 
+-   [`fd25572`](https://github.com/stdlib-js/stdlib/commit/fd255725f8ed897484127c0bd063a643e75c0490) - **docs:** add missing `@throws` tags [(#18137)](https://github.com/stdlib-js/stdlib/pull/18137) _(by Philipp Burckhardt)_
 -   [`5ed41e2`](https://github.com/stdlib-js/stdlib/commit/5ed41e2b20fc6284e984e48023042db6fea4c76d) - **fix:** correctly interpolate invalid arguments [(#18056)](https://github.com/stdlib-js/stdlib/pull/18056) _(by Anshika gupta, Athan Reines)_
 -   [`f4329b2`](https://github.com/stdlib-js/stdlib/commit/f4329b29e4e4a7b91c07572ace4cd10043d929c8) - **fix:** avoid breaking regional indicator pairs followed by extenders [(#17313)](https://github.com/stdlib-js/stdlib/pull/17313) _(by Aniket Rana, Mara Averick)_
 -   [`b5c0672`](https://github.com/stdlib-js/stdlib/commit/b5c067256d6d911e3a2162bb90c38c6d7076f97a) - **fix:** return last code point for single code unit strings [(#17837)](https://github.com/stdlib-js/stdlib/pull/17837) _(by Abhay Siri A M)_
